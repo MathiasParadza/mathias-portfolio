@@ -266,13 +266,14 @@ function App() {
         <motion.section {...reveal} className="section-card">
           <h2 className="section-title gradient-cyan">Professional Summary</h2>
           <p className="section-text">
-            Computer Science graduate in Networking &amp; Information Security from the University of
-            Zambia, with hands-on experience across IT and user support, network installation and
-            troubleshooting, and full-stack development, from first-line support for users and clients
-            to building and deploying live websites and web applications. Skilled in networking,
-            programming, databases, Linux administration, computer repair and cybersecurity. A
-            dependable, detail-oriented and analytical problem-solver who learns quickly and works
-            equally well in a team or independently.
+            Computer Science graduate (Networking &amp; Information Security, UNZA) with project
+            experience in full-stack development and systems administration. Developed The
+            Apostles’ Church in Zambia website with HTML5, CSS3, JavaScript, Bootstrap 5 and
+            Node.js, hosted on GitHub Pages with automated deployment through GitHub Actions. Built
+            QRPresence, a QR code attendance system, using Django, React (TypeScript), MySQL, JWT
+            authentication and the OpenAI API; a hospital management system in PHP and MySQL; and a
+            hybrid Beowulf cluster using Linux, NFS and MPI/OpenMP. Currently a Home Broadband
+            Installer at Airtel Zambia.
           </p>
         </motion.section>
 
